@@ -1,0 +1,43 @@
+body{
+    font-family: 'Courier New', Courier, monospace;
+    margin: 0;
+    background: linear-gradient(to top right , lightblue , lightgreen);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    min-height: 100vh;
+}
+.container{
+    background-color: rgba(250,250,250,.4);
+    box-shadow:  0 10px 20px black;
+    border-radius: 5px;
+    margin: 20px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+   
+    align-items: center;
+}
+input{
+    background-color: rgba(255, 255, 255, 0.482);
+    width: 80%;
+    padding: 10px;
+    font-size: 18px;
+    border: 2px solid rgba(255, 255, 255, 0.126);
+    outline: none;
+    border-radius: 3px;
+
+}
+button{
+    background-color: lightgreen;
+    text-align: center;
+    font: 18px;
+    border: none;
+    font-weight: 600;
+    width: 80%;
+    margin: 20px;
+    height: 40px;
+    border-radius: 5px;
+    cursor: pointer;
+}
